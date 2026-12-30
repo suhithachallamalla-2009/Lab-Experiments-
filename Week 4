@@ -1,0 +1,113 @@
+#include <stdio.h>
+
+int main()
+{
+    int A, B, C, D, E, F, G;
+
+    printf("Enter A,B,C,D,E,F,G Values: ");
+    scanf("%d%d%d%d%d%d%d", &A, &B, &C, &D, &E, &F, &G);
+
+    int result;
+
+    result = A + B*C + (D*E) + F*G;
+
+    printf("Result = %d", result);
+
+    return 0;
+}
+
+#include <stdio.h>
+
+int main()
+{
+    int A, B, C, D, result;
+
+    printf("Enter A, B, C and D values: ");
+    scanf("%d%d%d%d", &A, &B, &C, &D);
+
+    result = A / B * C - B + A * D / 3;
+
+    printf("Result = %d\n", result);
+
+    return 0;
+}
+
+#include <stdio.h>
+
+int main()
+{
+    int A = 5, B = 3;
+
+    printf("Result = %d", A+++B---A);
+
+    return 0;
+}
+#include <stdio.h>
+
+int main()
+{
+    int i = 5, J;
+
+    J = i++ + 7;
+
+    printf("J = %d\n", J);
+    printf("i = %d\n", i);
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b, c, maximum;
+
+    printf("Enter three numbers: ");
+    scanf("%d%d%d", &a, &b, &c);
+
+    maximum = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+
+    printf("Maximum number is = %d", maximum);
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int main()
+{
+    float m1, m2, m3, m4, m5;
+    float total, percentage, average;
+
+    printf("Enter marks in 5 subjects: ");
+    scanf("%f%f%f%f%f", &m1, &m2, &m3, &m4, &m5);
+
+    total = m1 + m2 + m3 + m4 + m5;
+
+    average = total / 5;
+
+    percentage = (total / 500) * 100;
+
+    printf("\nTotal = %.2f\n", total);
+
+    printf("Average = %.2f\n", average);
+
+    printf("Percentage = %.2f%%\n", percentage);
+
+    return 0;
+}
