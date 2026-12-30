@@ -1,0 +1,86 @@
+// Find sum and average of 3 numbers
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b, c, sum;
+    float avg;
+
+    printf("Enter a: ");
+    scanf("%d", &a);
+
+    printf("Enter b: ");
+    scanf("%d", &b);
+
+    printf("Enter c: ");
+    scanf("%d", &c);
+
+    sum = a + b + c;
+
+    avg = (float)sum / 3;
+
+    printf("The sum of %d, %d and %d is %d", a, b, c, sum);
+
+    printf("\nThe average is %f", avg);
+
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int main()
+{
+    float c, f;
+
+    printf("Enter the temperature in celsius: ");
+    scanf("%f", &c);
+
+    f = (c * (9.0 / 5.0)) + 32;
+
+    printf("Temperature in fahrenheit is %f", f);
+
+    // Convert back to celsius
+    c = (f - 32) * (5.0 / 9.0);
+
+    printf("\nTemperature in celsius is %f", c);
+
+    return 0;
+}
+
+
+
+
+
+
+// Simple interest
+
+#include <stdio.h>
+
+int main()
+{
+    float p, t, r, si;
+
+    printf("Enter the principal amount in rupees: ");
+    scanf("%f", &p);
+
+    printf("Enter the term duration in years: ");
+    scanf("%f", &t);
+
+    printf("Enter the rate of interest: ");
+    scanf("%f", &r);
+
+    si = (p * t * r) / 100;
+
+    printf("Simple Interest is %f", si);
+
+    return 0;
+}
