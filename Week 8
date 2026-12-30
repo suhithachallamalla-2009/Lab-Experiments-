@@ -1,0 +1,136 @@
+#include <stdio.h>
+
+int fib(int n);
+
+int main()
+{
+    int n, i, result;
+
+    printf("Enter the number: ");
+    scanf("%d", &n);
+
+    result = fib(n);
+    printf("The Fibonacci number at index %d is: %d\n", n, result);
+
+    printf("Fibonacci Series: ");
+    for (i = 0; i <= n; i++)
+    {
+        printf("%d ", fib(i));
+    }
+
+    return 0;
+}
+
+int fib(int n)
+{
+    if (n == 0 || n == 1)
+        return n;
+    else
+        return fib(n - 1) + fib(n - 2);
+}
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int gcd(int a, int b);
+int lcm(int a, int b);
+
+int main()
+{
+    int a, b, result, result1;
+
+    printf("Enter a and b values: ");
+    scanf("%d%d", &a, &b);
+
+    result = gcd(a, b);
+    result1 = lcm(a, b);
+
+    printf("\nThe GCD of a and b is: %d", result);
+    printf("\nThe LCM of a and b is: %d", result1);
+
+    return 0;
+}
+
+int gcd(int a, int b)
+{
+    if (b == 0)
+        return a;
+    return gcd(b, a % b);
+}
+
+int lcm(int a, int b)
+{
+    return (a * b) / gcd(a, b);
+}
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int factorial(int n);
+
+int main()
+{
+    int n, result;
+
+    printf("Enter n value: ");
+    scanf("%d", &n);
+
+    result = factorial(n);
+    printf("The factorial of given number %d is: %d\n", n, result);
+
+    return 0;
+}
+
+int factorial(int n)
+{
+    if (n == 0 || n == 1)
+        return 1;
+    else
+        return n * factorial(n - 1);
+}
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int sum(int n);
+
+int main()
+{
+    int n, result;
+
+    printf("Enter n value: ");
+    scanf("%d", &n);
+
+    result = sum(n);
+    printf("The sum is: %d\n", result);
+
+    return 0;
+}
+
+int sum(int n)
+{
+    if (n == 0)
+        return 0;
+    else
+        return n + sum(n - 1);
+}
